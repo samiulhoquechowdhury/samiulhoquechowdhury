@@ -7,7 +7,7 @@
 
 <br>
 
-<a href="https://linkedin.com/in/samiulhoquechowdhury"><img src="./assets/link-linkedin.svg" height="38" alt="LinkedIn"></a>&nbsp;
+<a href="https://www.linkedin.com/in/samiul-hoque-chowdhury-60805818b/"><img src="./assets/link-linkedin.svg" height="38" alt="LinkedIn"></a>&nbsp;
 <a href="https://x.com/Samiul_018"><img src="./assets/link-x.svg" height="38" alt="X"></a>&nbsp;
 <a href="https://instagram.com/johnny_instaa"><img src="./assets/link-instagram.svg" height="38" alt="Instagram"></a>
 
